@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: backend-lab
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/backend_lab
+    username: ${DB_USERNAME:lab_user}
+    password: ${DB_PASSWORD:lab_password}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
