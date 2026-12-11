@@ -62,6 +62,7 @@ backend-lab/
 ├── README.md
 ├── docs/
 │   ├── learning-roadmap.md
+│   ├── experiment-catalog.md
 │   └── experiment-guide.md
 ├── src/
 │   ├── main/
@@ -177,7 +178,8 @@ Swagger UI는 API 탐색 및 수동 검증 도구이지 부하 테스트 도구�
 
 ## 7. 학습 문서
 
-- [학습 로드맵](docs/learning-roadmap.md): 전체 학습 범위와 우선순위
-- [실험 가이드](docs/experiment-guide.md): 구현, 요청 전송, 측정, 테스트 및 기록 규칙
+- [학습 로드맵](docs/learning-roadmap.md) — 전체 학습 범위와 우선순위
+- [학습 및 실험 목록](docs/experiment-catalog.md) — 주제별 문제 상황, 비교 대상 및 검증 항목
+- [실험 가이드](docs/experiment-guide.md) — 구현, 요청 전송, 측정, 테스트 및 기록 규칙
 
 실험별로 문제, 가설, 실행 방법, 실제 결과, 해결 방법, 장단점 및 한계를 기록한다. 변경 이력은 Git으로 관리한다. 별도 CHANGELOG는 만들지 않는다.

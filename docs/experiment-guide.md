@@ -187,7 +187,7 @@ k6 run -e IDEMPOTENCY_KEY=lab-run-001 scripts/load-tests/idempotency.js
 | 정합성 | 주문 수, 잔액, 재고, 중복, 롤백, 최종 상태 | SQL, JUnit, Testcontainers |
 | 동시성 | 성공·실패·충돌, Lock 대기, 재시도, 처리량 | k6, pg_locks, pg_stat_activity |
 | JPA / DB | SQL 수, 실제 행 수, 실행계획, 버퍼, DB 시간 | Hibernate Statistics, EXPLAIN (ANALYZE, BUFFERS) |
-| 서버 자원 | CPU, Heap, GC pause, 스레드, 연결 풀 active/pending | Actuator, Micrometer, JFR, JDK 도구 |
+| 서버 자원 | CPU, Heap, GC pause, 스레드, 연결 풀 active/pending | Actuator, Micrometer, JFR, Java Mission Control, VisualVM, JDK 도구 |
 | 캐시 | 적중률, DB 요청, 키 수, TTL, 메모리, stale 응답 | Redis 지표, Micrometer, 로그 |
 | 부하 | RPS/TPS, p50/p95/p99, 오류율, 처리량, 큐 길이 | k6, Actuator, Prometheus/Grafana |
 | 설계 | 변경 범위, 책임, 결합도, 의존성 방향, 테스트 용이성 | 코드 리뷰, 테스트 |
